@@ -6,8 +6,9 @@ Windows
 Username:champuser
 Password:HappySky11
 
-A brief (one sentence) summary describing what you did in the lab.
+### A brief (one sentence) summary describing what you did in the lab.
 
+Done in windows and cmd. used the commands below to locate information on servers and addresses.
 ## Commands and instructions that I found useful:
 
 windows ip configuration (ipconfig)
