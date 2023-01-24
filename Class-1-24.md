@@ -64,6 +64,7 @@ whoever has the token get's to talk
 **Star network topology**
 
 Very common in modern LANs
+
 Pros:
 
 Cable break only affects on node!
