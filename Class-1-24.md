@@ -43,6 +43,7 @@ Pros:
 >Highly Redundant Paths
 > “Fault Tolerant”
 >Network stays up if a cable fails
+
 Cons:
 >Complicated cabling...and lots of it (expensive)
 > Does not “scale” well
@@ -63,13 +64,18 @@ whoever has the token get's to talk
 **Star network topology**
 
 Very common in modern LANs
-• Pros:
-o Cable break only affects on node!
-o Nodes don’t have to share cable to 
+Pros:
+
+Cable break only affects on node!
+
+Nodes don’t have to share cable to 
 central device
-• Cons:
-o Uses lots of cabling
-o If central device fails, network is down
+
+Cons:
+
+Uses lots of cabling
+
+If central device fails, network is down
 
 
 
