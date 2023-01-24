@@ -52,6 +52,7 @@ Cons:
 **Common Bus network topology** 
 
 only one convo at a time
+electrical and security issues
 
 also known as line topology, is a type of network topology in which all devices in the network are connected by one central RJ-45 network cable or coaxial cable
 
@@ -63,7 +64,8 @@ whoever has the token get's to talk
 
 **Star network topology**
 
-Very common in modern LANs
+Very common in modern LANs, 
+wifi is like a star
 
 Pros:
 
@@ -76,7 +78,11 @@ Cons:
 
 >Uses lots of cabling
 
->If central device fails, network is down
+>If the central device fails, the network is down
+
+**Star-Mesh Hybrid Topology**
+
+Balance of efficiency and redundancy, Star is used to connect user devices, But backbone devices are meshed
 
 
 
