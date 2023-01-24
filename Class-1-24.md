@@ -86,6 +86,17 @@ Balance of efficiency and redundancy, Star is used to connect user devices, But 
 
 
 
+each hex is 4 bits
+
+a: application
+penguin: 
+says: 
+nobody: network
+drinks: data link
+pepsi: physical
+
+(ip config gets mac address, subnet mask, default gateway)
+MAC address works at layer 2
 
 
 
