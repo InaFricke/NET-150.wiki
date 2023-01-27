@@ -15,3 +15,5 @@ use "ip route show" to locate the IP address
 
 ping (IP) works for linux
 
+ping (link) do not include https
+
