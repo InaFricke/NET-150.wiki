@@ -10,25 +10,25 @@ Only the data that needs to be sent across the bridge to the adjacent network se
 
 This makes it possible to isolate or segment the network data traffic.
 
-**Bridge Table**
+### Bridge Table
 
 A list of MAC addresses and port locations for hosts connected to the bridge ports
 
 MAC     Port #
 MAC     Port #
 
-**Broadcast**
+### Broadcast
 
-**A data transmission sent to all connected devices**
+A data transmission sent to all connected devices**
 
-ARP
+### ARP
 
 Address Resolution Protocol
 
-Broadcast Storm
+### Broadcast Storm
 
 Excessive amounts of broadcasts
 
-Network Slowdown
+### Network Slowdown
 
 Degraded network performance
