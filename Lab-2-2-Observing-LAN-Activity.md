@@ -15,5 +15,9 @@ use "ip route show" to locate the IP address
 
 ping (IP) works for linux
 
+ping -c 4 (ip)  only run 4 times
+
+ctrl c to escape from constant running
+
 ping (link) do not include https
 
