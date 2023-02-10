@@ -1,4 +1,4 @@
-Objective: Understand broadcast domains on a layer 2 LAN
+****Objective: Understand broadcast domains on a layer 2 LAN
 
 Goals:
 
@@ -13,12 +13,10 @@ ping 8.8.8.8
 ICMP protocol is used
 when using Linux use the command:
 
-ip addr
+**ip addr**
 
 to look up the computer's IP address
 
-
-Make sure you understand ARP
-Make sure you know how to capture a packet and how to look through network traffic. 
-
 The search bar at the top of Wireshark is a great tool to filter.
+
+analyzed network traffic between my workstation and my partners.  
