@@ -20,3 +20,8 @@ to look up the computer's IP address
 The search bar at the top of Wireshark is a great tool to filter.
 
 analyzed network traffic between my workstation and my partners.  
+
+
+**netstat** windows/ most systems   
+
+TCP show open connections
