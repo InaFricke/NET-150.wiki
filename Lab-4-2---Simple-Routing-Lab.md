@@ -18,7 +18,7 @@ To set the gateway for a PC, choose the Config tab, and then choose 'Settings' i
 
 In most networks, the default gateway is assigned an IP address, which is typically the first usable IP address in the subnet.
 
-How do you set the ** IP and subnet mask ** on **different interfaces** of a multilayer switch?
+How do you set the **IP and subnet mask** on **different interfaces** of a multilayer switch?
 
 each port is a distinct interface, they all have to be given their own address.
 
