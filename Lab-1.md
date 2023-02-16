@@ -6,9 +6,12 @@ Windows
 Username:champuser
 Password:HappySky11
 
-### A brief (one sentence) summary describing what you did in the lab.
+### summary / Objective
 
 Done in windows and cmd. used the commands below to locate information on servers and addresses.
+
+Test simple network connectivity using common command-line tools like ping, tracert, and nslookup.  Introduce concepts of IP addresses and hostnames.
+
 ## Commands and instructions that I found useful:
 
 windows ip configuration (ipconfig)
@@ -26,9 +29,7 @@ In computer networks a diagnostic tool for displaying the route (path) and measu
  nslookup: This command line tool is used to querying the Domain Name System (DNS) to obtain domain name or IP address mapping or for any other specific DNS record.
 
 
-
-
 Problems during the lab, and what troubleshooting steps taken to fix them.
 specific items to include/ questions to answer
 
-Turn Windows firewalls back on at the end of the lab.
+Remember to turn Windows firewalls back on at the end of the lab.
