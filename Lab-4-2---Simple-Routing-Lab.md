@@ -13,13 +13,13 @@ IP address: 192.168.1.10
 Subnet Mask: 255.255.255.0
 
 
-## How do you set the ** gateway address** on a workstation in Packet Tracer?
+## How do you set the gateway address on a workstation in Packet Tracer?
 
 To set the gateway for a PC, choose the Config tab, and then choose 'Settings' in the left-hand menu. You can enter the gateway IP in the 'Gateway' field (make sure the 'Static' button above it is selected). 
 
 In most networks, the default gateway is assigned an IP address, which is typically the first usable IP address in the subnet.
 
-How do you set the **IP and subnet mask** on **different interfaces** of a multilayer switch?
+## How do you set the IP and subnet mask on different interfaces of a multilayer switch?
 
 each port is a distinct interface, they all have to be given their own address.
 
@@ -32,19 +32,20 @@ FastEthernet0/1: 192.168.1.1
 FastEthernet0/2: 192.168.2.1
 FastEthernet0/3: 192.168.3.1
 All subnet masks will be 255.255.255.0
-
  
 Ping can be used to test the connectivity. 
-Note that sometimes the first ping request between two machines will time out - this is just a relic of Packet Tracer, and subsequent pings should succeed.
+sometimes the first ping request between two machines will time out
 
-How do you **enter simulation **mode in Packet Tracer?
+## How do you enter simulation mode in Packet Tracer?
 
 Click on the Simulation button in the bottom-right corner of the Packet Tracer window.
 ![image](https://user-images.githubusercontent.com/112408740/218335403-ae732e01-65e0-4b74-b3ef-ff684585190d.png)
 
-How do you set **which types of packets you want to see** in Simulation Mode?
+## How do you set which types of packets you want to see in Simulation Mode?
 
-A Simulation panel will appear on the right side of the window. Since Packet Tracer will simulate many protocols by default, click the 'Show All/None' button at the bottom of this window, and then click the 'Edit Filters' button. Check the ICMP box in the IPv4 tab of the window that pops up.
+A Simulation panel will appear on the right side of the window. 
+
+Since Packet Tracer will simulate many protocols by default, click the 'Show All/None' button at the bottom of this window, and then click the 'Edit Filters' button. Check the ICMP box in the IPv4 tab of the window that pops up.
 
 (I had to deselect everything else)
 
