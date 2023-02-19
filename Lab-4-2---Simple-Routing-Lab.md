@@ -1,18 +1,19 @@
 Teach Journal:
 
-Define default gateway?
+## Define default gateway?
 
 The default gateway is used to communicate with devices out side the LAN unless a specific path is given. The default gateway is assigned an IP address, which is typically the first usable IP address in the subnet.
 
-What is a subnet mask?
+## What is a subnet mask?
 
 A subnet mask is a 32-bit binary number used to divide an IP address into network and host addresses
 Exp. I have highlighted the portion of the subnet mask that represents the network. The unhighlighted section represents the host address. I believe with a subnet mask of  255.255.255.0, 254 host addresses can be used to assign IP addresses to devices on the network. Originally 256 but the first and last are used for the network and broadcast addresses.
+
 IP address: 192.168.1.10
 Subnet Mask: 255.255.255.0
 
 
-How do you set the **gateway address** on a workstation in Packet Tracer?
+## How do you set the ** gateway address** on a workstation in Packet Tracer?
 
 To set the gateway for a PC, choose the Config tab, and then choose 'Settings' in the left-hand menu. You can enter the gateway IP in the 'Gateway' field (make sure the 'Static' button above it is selected). 
 
