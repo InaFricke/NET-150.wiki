@@ -6,7 +6,12 @@ Use the Router-PT-Empty and add three PT-ROUTER-NM-1CFE Modules to the router. T
 2. select the PT-ROUTER-NM-1CFE Module and drag it to the empty slot furthest to the right, repeat with the right most empty slots. 
 3. Turn the route back on.
 
-Router configuration:
+# Network Setup 
+
+![image](https://user-images.githubusercontent.com/112408740/220403038-f9f9419f-8a5a-45bb-91b6-d0197240868b.png)
+
+
+# Router IP configuration:
 
 ### Turn the Port status on
 
@@ -15,4 +20,11 @@ Router configuration:
 ![image](https://user-images.githubusercontent.com/112408740/220401340-5c8442bd-4579-4768-8469-613c65496cc8.png)
 
 ![image](https://user-images.githubusercontent.com/112408740/220401552-33d1ac41-95ef-4edc-849c-750ded9f35cc.png)
+
+## Ping from PING ME to HELLO
+HELLO IP: 192.168.3.2
+
+PING ME IP: 192.168.1.2
+
+![image](https://user-images.githubusercontent.com/112408740/220402429-a51564fe-b36c-42e7-8429-86b193799fe3.png)
 
