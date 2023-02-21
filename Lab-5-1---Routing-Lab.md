@@ -28,3 +28,14 @@ PING ME IP: 192.168.1.2
 
 ![image](https://user-images.githubusercontent.com/112408740/220402429-a51564fe-b36c-42e7-8429-86b193799fe3.png)
 
+### Sniffer
+
+I am stuck my router is connecting to the sniffer but the switch will not.
+
+![image](https://user-images.githubusercontent.com/112408740/220473780-752cd85d-b966-4145-b540-3330cf4ed827.png)
+
+port status is on
+
+I went from the switch to the sniffer and sniffer to the router following the video exactly.
+
+
