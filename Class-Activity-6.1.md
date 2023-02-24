@@ -1,6 +1,6 @@
 ### Add a screen capture of your IP address and Subnet mask.
 
-![image](https://user-images.githubusercontent.com/112408740/221219309-ac84f562-aab4-4f1f-a5c6-b7b472c002cd.png)
+![image](https://user-images.githubusercontent.com/112408740/221220430-8dfa8a00-778a-4bd8-9e4a-d299babd1af0.png)
 
 ### The binary representation of your IP Address
 
