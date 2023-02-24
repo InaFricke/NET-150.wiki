@@ -43,5 +43,7 @@ I switched to a cross-over cable and it worked.
 ###  Deliverable 4: SCREEN CAPTURE of sniffer GUI info.
 ![image](https://user-images.githubusercontent.com/112408740/221212362-a771af44-d719-4dc4-af37-65e79eb7f0cf.png)
 
+### Deliverable 5: What was different about the sniffer information when it was connected to a hub? 
+![image](https://user-images.githubusercontent.com/112408740/221216357-3409d9a2-5b95-4eef-ad93-12598257916b.png)
 
 
