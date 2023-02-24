@@ -19,11 +19,20 @@
 
 ### The Network ID
 
+192.168.3
 
 ### The Host ID
 
+105
+
 ### The First Usable Host IP in your Network
+
+192.168.3.1
 
 ### The Last Usable Host IP in your Network
 
+192.168.3.254
+
 ### The Broadcast IP
+
+192.168.3.255
