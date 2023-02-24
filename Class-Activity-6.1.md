@@ -19,7 +19,7 @@
 
 ### The Network ID
 
-192.168.3
+192.168.3.0
 
 ### The Host ID
 
@@ -36,5 +36,5 @@
 ### The Broadcast IP
 
 192.168.3.255
-or
-192.168.3.0?
+
+192.168.3.0 network ID for the router
