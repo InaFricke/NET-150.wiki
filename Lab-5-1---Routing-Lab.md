@@ -38,4 +38,10 @@ port status is on
 
 I went from the switch to the sniffer and sniffer to the router following the video exactly.
 
+I switched to a cross-over cable and it worked.
+
+###  Deliverable 4: SCREEN CAPTURE of sniffer GUI info.
+![image](https://user-images.githubusercontent.com/112408740/221212362-a771af44-d719-4dc4-af37-65e79eb7f0cf.png)
+
+
 
