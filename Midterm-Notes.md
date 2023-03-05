@@ -88,3 +88,26 @@ The data link layer establishes and terminates a connection between two physical
 1. Physical Layer
 
 The physical layer is responsible for the physical cable or wireless connection between network nodes. It defines the connector, the electrical cable or wireless technology connecting the devices, and is responsible for transmission of the raw data, which is simply a series of 0s and 1s, while taking care of bit rate control.
+
+### Subnetting
+
+Subnetting is the process of dividing a larger network into smaller subnetworks or subnets. This can improve network performance, security, and management.
+
+To subnet a network, you need to select an appropriate subnet mask. The subnet mask is a 32-bit binary number that is used to divide an IP address into the network and host portions. The bits in the subnet mask that are set to 1 represent the network portion, while the bits set to 0 represent the host portion.
+
+For example, if you have an IP address of 192.168.0.1 with a subnet mask of 255.255.255.0, the first 24 bits of the IP address (192.168.0) represent the network portion, while the last 8 bits (1) represent the host portion.
+
+To identify the network address, you simply need to set all of the bits in the host portion to 0. In the example above, the network address would be 192.168.0.0.
+
+To identify the broadcast address, you need to set all of the bits in the host portion to 1. In the example above, the broadcast address would be 192.168.0.255.
+
+To identify the usable host ranges in a subnet, you need to exclude the network address and the broadcast address from the available range of IP addresses. For example, if you have a subnet with a network address of 192.168.0.0 and a broadcast address of 192.168.0.255, the usable host range would be from 192.168.0.1 to 192.168.0.254. This range includes 254 IP addresses that can be assigned to devices on the subnet.
+
+### Private IP addressing
+
+10.0.0.0 - 10.255.255.255 (10/8 prefix)
+172.16.0.0 - 172.31.255.255 (172.16/12 prefix)
+192.168.0.0 - 192.168.255.255 (192.168/16 prefix)
+
+
+
