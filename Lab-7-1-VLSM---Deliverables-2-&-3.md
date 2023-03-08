@@ -1,5 +1,11 @@
 # Lab 7.1
 
+### Create a chart/ plan
+
+<img width="977" alt="image" src="https://user-images.githubusercontent.com/112408740/223815621-0a9a70ee-bec1-41d7-8618-2566ed16afab.png">
+
+### RIP
+
 it is important that the RIP protocol be set to RIP Version 2 before adding 172.16.0.0 as the network. 
 
 There may be other ways of doing this, but here is how I did it. 
