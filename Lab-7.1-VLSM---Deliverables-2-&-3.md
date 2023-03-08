@@ -20,3 +20,13 @@ issue: I had trouble connecting 3-gigabit ethernet ports to one router. They sho
 ![image](https://user-images.githubusercontent.com/112408740/223789625-6d138fd9-9bef-4b1a-96d5-336b98454b67.png)
 
 3-Turn on the router and you can occupy that interface
+
+# process
+
+1. 
+Setup Gigabit ethernet ports by drag and drop
+2. 
+set up serial
+3. 
+Setup Rip table
+<img width="552" alt="image" src="https://user-images.githubusercontent.com/112408740/223792240-d464bff8-1354-48b2-95d3-3d3caa088b37.png">
