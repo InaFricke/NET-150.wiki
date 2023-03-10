@@ -98,3 +98,17 @@ Converting this binary result back to decimal gives the network address of 153.1
 
 Therefore, the network address for the IP address 153.104.21.10 /23 is 153.104.20.0.
 
+# ___ is a protocol used by systems to determine the MAC address of another system on the same network (ARP)
+
+
+The protocol used by systems to determine the MAC address of another system on the same network is Address Resolution Protocol (ARP). 
+
+ARP is used to map a known IP address to a MAC address.
+
+When a device needs to communicate with another device on the same network, it first checks its ARP cache to see if it already has the MAC address of the destination device. 
+
+If it doesn't have the MAC address, it sends an ARP broadcast message to all devices on the network asking for the MAC address of the device with the specific IP address. 
+
+The device with the matching IP address responds with its MAC address, allowing the requesting device to complete the communication.
+
+
