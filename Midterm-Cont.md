@@ -127,4 +127,21 @@ Displayed in 12 hexadecimal digits ex: 33:c4:d8:90:e2:fb
 The first 6 hex codes are used to indicate the organizationally unique identifier (OUI)
 MAC address is assigned by the manufacturer/vendor 
 
+A valid [MAC address](https://www.geeksforgeeks.org/introduction-of-mac-address-in-computer-network/) must satisfy the following conditions: 
+
+It must contain 12 hexadecimal digits.
+One way to represent them is to form six pairs of the characters separated with a hyphen (-) or colon(:). For example, 01-23-45-67-89-AB is a valid MAC address.
+Another way to represent them is to form three groups of four hexadecimal digits separated by dots(.). For example, 0123.4567.89AB is a valid MAC address.
+
+IPv4
 ![](https://study.com/cimages/multimages/16/512px-ipv4_address.svg.png)
+
+Subnet Mask (True or False Q) (probs false because subnets are 32bit, not 48)
+
+The Block ID is the first six characters of a MAC address. 
+
+# Conectivity
+
+ping
+
+tracert
