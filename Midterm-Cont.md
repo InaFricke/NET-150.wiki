@@ -37,3 +37,10 @@ technologies working in this layer are
 5. [Session layer](https://learning.oreilly.com/library/view/networking-essentials-a/9780134866116/glossary.xhtml#glo_493): Provides the control functions necessary to establish, manage, and terminate the connections as required to satisfy the user request. Examples of technologies working in this layer are Network File System (NFS) and Structured Query Language (SQL).
 6. [Presentation layer](https://learning.oreilly.com/library/view/networking-essentials-a/9780134866116/glossary.xhtml#glo_434): Accepts and structures the messages for the application. It translates the message from one code to another, if necessary. This layer is responsible for data compression and encryption. Examples of technologies working in this layer are American Standard Code for Information Interchange (ASCII) and Joint Photographic Experts Group (JPEG).
 7. [Application layer](https://learning.oreilly.com/library/view/networking-essentials-a/9780134866116/glossary.xhtml#glo_28): Interacts with application programs that incorporate a communication component such as your Internet browser and email. This layer is responsible for logging the message in, interpreting the request, and determining what information is needed to support the request. Examples are Hypertext Transfer Protocol (HTTP) for web browsing, File Transfer Protocol (FTP) for transferring files, and Simple Mail Transfer Protocol (SMTP) for email transmission.
+
+# Routers
+
+Routers **operate at layer 3**, the network layer, of the OSI model. At this layer, routers use **IP addresses** to route packets between different networks.
+
+(When a router receives a packet, it looks at the destination IP address in the packet header and uses its routing table to determine the best path for the packet to reach its destination. The router then forwards the packet to the next hop in the path.
+Routers may also perform other functions such as network address translation (NAT) and access control lists (ACLs) to control the flow of traffic.)
