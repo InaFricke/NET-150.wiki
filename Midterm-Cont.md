@@ -44,3 +44,57 @@ Routers **operate at layer 3**, the network layer, of the OSI model. At this lay
 
 (When a router receives a packet, it looks at the destination IP address in the packet header and uses its routing table to determine the best path for the packet to reach its destination. The router then forwards the packet to the next hop in the path.
 Routers may also perform other functions such as network address translation (NAT) and access control lists (ACLs) to control the flow of traffic.)
+
+# Switch 
+
+A switch operates at **layer 2**, the data link layer, of the OSI model. At this layer, switches use **MAC addresses** to forward frames between devices on the same network.
+
+(When a switch receives a frame, it looks at the destination MAC address in the frame header and uses its MAC address table to determine the best port to forward the frame to. The switch then forwards the frame only to the port where the destination device is located, rather than broadcasting it to all ports like a hub would.
+
+Switches build their MAC address table dynamically through a process called "learning." When a switch receives a frame from a device on a port, it associates the source MAC address of the frame with that port in its MAC address table. This way, the switch can quickly look up the destination MAC address of a frame in its table and forward it to the correct port.
+
+Switches may also perform other functions such as VLAN tagging and Quality of Service (QoS) to prioritize network traffic.)
+
+# Broadcast addresses
+
+Layer 2: there is a special broadcast MAC address that is used in Layer 2 networks, which is called the "broadcast MAC address" or the "MAC broadcast address." The broadcast MAC address is represented by a string of hexadecimal digits, where all bits are set to 1, which is FF:FF:FF:FF:FF:FF in the standard notation.
+
+When a device sends a frame with the destination MAC address set to the broadcast MAC address, it is delivered to all devices on the same network segment. This is called a "broadcast frame," and it is used for network discovery, DHCP requests, and other network management tasks.
+
+# Switch
+
+A [layer 2 switch](https://learning.oreilly.com/library/view/networking-essentials-a/9780134866116/glossary.xhtml#glo_291) is an improved network technology that addresses the issues of providing direct data connections, minimizing data collisions, and maximizing the use of a LAN’s bandwidth
+improves the efficiency of the data transfer in the network. 
+It operates at layer 2 of the OSI model and therefore uses the MAC or Ethernet address for making decisions related to forwarding data packets. 
+The switch monitors data traffic on its ports and collects MAC address information in the same way a bridge does to build a table of MAC addresses for the devices connected to its ports. 
+Much like a hub, a switch has multiple ports; much like a bridge, a switch can switch in a data connection from any port to any other port (and, therefore, a switch is sometimes called a [multiport bridge](https://learning.oreilly.com/library/view/networking-essentials-a/9780134866116/glossary.xhtml#glo_352)). 
+A switch minimizes traffic congestion and isolates data traffic in the LAN.
+
+# Switch vs hub
+
+In a network with a switch and computers, when a broadcast frame is sent, it is delivered to all devices connected to the switch, regardless of whether they are the intended recipients of the message or not. This includes all computers, printers, servers, and any other devices connected to the switch.
+
+However, in a network with a hub, when a broadcast frame is sent, it is delivered to all devices connected to the hub, including the original sender of the broadcast frame. This can cause unnecessary traffic on the network, as each device connected to the hub will process the broadcast frame, even if it is not the intended recipient of the message
+
+# Network address from IP
+
+![](https://www.tutorialspoint.com/ipv4/images/class_a_subnets.jpg)
+
+153.104.21.10 /23
+
+To find the network address for the IP address 153.104.21.10 /23, we need to perform a bitwise AND operation between the IP address and the subnet mask.
+
+The subnet mask for /23 subnet is 255.255.254.0 in dotted decimal notation, or 11111111.11111111.11111110.00000000 in binary.
+
+Converting the IP address to binary gives:
+
+153.104.21.10 = 10011001.01101000.00010101.00001010
+
+Performing a bitwise AND operation between the IP address and the subnet mask gives:
+
+10011001.01101000.00010100.00000000
+
+Converting this binary result back to decimal gives the network address of 153.104.20.0.
+
+Therefore, the network address for the IP address 153.104.21.10 /23 is 153.104.20.0.
+
