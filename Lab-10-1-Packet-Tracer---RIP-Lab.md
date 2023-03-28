@@ -28,6 +28,13 @@ Configuring RIP involves
 - Enabling it on the router
 - declaring which of the directly connected networks should be advertised
 
+Commands:
+
+**Router rip**
+
+**version 2**
+
+![image](https://user-images.githubusercontent.com/112408740/228283233-3da25d94-35bd-4001-8419-adca7078fb46.png)
 
 
 
