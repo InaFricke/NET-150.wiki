@@ -13,4 +13,5 @@ ROUTER 2 Static:
 <img width="312" alt="image" src="https://user-images.githubusercontent.com/112408740/228270439-fa8e715f-b011-47ca-b85a-f9000730e714.png">
 
 ROUTER 0 Static:
+
 <img width="357" alt="image" src="https://user-images.githubusercontent.com/112408740/228271123-5ea7e752-e8eb-4d35-8252-3d3d14770769.png">
