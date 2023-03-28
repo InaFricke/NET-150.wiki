@@ -59,6 +59,7 @@ Commands:
 
 10.10.20.0
 
+Successful ping to all computers
 
 Add an entry for configuring RIPv2 on Cisco
 Include any troubleshooting steps you had to take
