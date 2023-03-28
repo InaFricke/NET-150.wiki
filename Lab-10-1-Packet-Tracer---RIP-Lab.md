@@ -36,6 +36,13 @@ Commands:
 
 ![image](https://user-images.githubusercontent.com/112408740/228283233-3da25d94-35bd-4001-8419-adca7078fb46.png)
 
+<img width="381" alt="image" src="https://user-images.githubusercontent.com/112408740/228284737-38f489a9-6e83-49bf-a3b9-7a63f53110cf.png">
+
+ROUTER 3
+
+192.168.10.0
+
+10.10.10.2
 
 
 Add an entry for configuring RIPv2 on Cisco
