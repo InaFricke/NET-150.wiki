@@ -49,7 +49,15 @@ ROUTER 3
 
 192.168.10.0
 
-10.10.10.2
+10.10.10.0
+
+ROUTER 1
+
+192.168.20.0
+
+10.10.10.0
+
+10.10.20.0
 
 
 Add an entry for configuring RIPv2 on Cisco
