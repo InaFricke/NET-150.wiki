@@ -38,6 +38,13 @@ Commands:
 
 <img width="381" alt="image" src="https://user-images.githubusercontent.com/112408740/228284737-38f489a9-6e83-49bf-a3b9-7a63f53110cf.png">
 
+ROUTER 2
+
+192.168.30.0
+
+10.10.20.0
+
+
 ROUTER 3
 
 192.168.10.0
