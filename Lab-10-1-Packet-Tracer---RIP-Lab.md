@@ -61,5 +61,9 @@ Commands:
 
 Successful ping to all computers
 
+Go to R2, exit "config" mode, and type "show ip route".  You should see all of the networks in the table.
+
+![image](https://user-images.githubusercontent.com/112408740/228310673-a63bcf77-729b-400b-a68e-61fb72d6b340.png)
+
 Add an entry for configuring RIPv2 on Cisco
 Include any troubleshooting steps you had to take
