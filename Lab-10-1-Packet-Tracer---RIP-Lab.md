@@ -65,5 +65,7 @@ Go to R2, exit "config" mode, and type "show ip route".  You should see all of t
 
 ![image](https://user-images.githubusercontent.com/112408740/228310673-a63bcf77-729b-400b-a68e-61fb72d6b340.png)
 
+My simulation mode is showing things besides RIP I have checked all connections and is unsure of the issue. I have filtered it so it should only show rip but it will not apear.
+
 Add an entry for configuring RIPv2 on Cisco
 Include any troubleshooting steps you had to take
