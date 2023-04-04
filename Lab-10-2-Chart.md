@@ -51,6 +51,8 @@ PC IP
 ***
 
 
+<img width="700" alt="image" src="https://user-images.githubusercontent.com/112408740/229825723-20269012-88e3-4f0e-a211-dc2b1e972732.png">
+
 
 Step 2: Assign Ip Address on each Router port
 
