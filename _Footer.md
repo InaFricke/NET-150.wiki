@@ -1,2 +1,4 @@
+<details>
+ <summary> Resources </summary>
+
 </details>
- <summary>Lab 1 </summary>
